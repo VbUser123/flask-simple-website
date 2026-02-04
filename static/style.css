@@ -1,0 +1,59 @@
+/* Reset some default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(120deg, #e0eafc, #cfdef3);
+    min-height: 100vh;
+}
+
+/* Top navigation bar */
+.navbar {
+    background-color: #1f2933;
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.navbar a {
+    color: #ffffff;
+    margin: 0 20px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #38bdf8;
+}
+
+/* Main content card */
+.container {
+    width: 60%;
+    margin: 70px auto;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Headings */
+.container h1 {
+    font-size: 32px;
+    color: #1f2933;
+    margin-bottom: 15px;
+}
+
+/* Paragraph text */
+.container p {
+    font-size: 17px;
+    color: #4b5563;
+    line-height: 1.6;
+}
